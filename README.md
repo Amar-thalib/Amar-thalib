@@ -10,5 +10,3 @@
 <img src="https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white"/>
 <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
-
-[![Amar's GitHub stats](https://github-stats-extended.vercel.app/api?username=Amar-thalib)](https://github.com/stats-organization/github-stats-extended)
