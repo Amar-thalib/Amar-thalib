@@ -1,6 +1,6 @@
 ![i](github.png)
 
-
+my name is amar student of SMK isfi bjm my major is software and game development 
 
 ## skills
 
